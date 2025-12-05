@@ -1,0 +1,32 @@
+[
+    {
+        "title": "Major Breakthrough in Quantum Computing Research",
+        "story": "Researchers have announced a significant advancement in quantum error correction, bringing the industry closer to practical, scalable quantum computers. This breakthrough could dramatically accelerate developments in cryptography, drug discovery, and complex simulations.",
+        "image": "https://images.pexels.com/photos/1105379/pexels-photo-1105379.jpeg"
+    },
+    {
+        "title": "Breakthrough in Mobile App UI/UX Course Design",
+        "story": "The Mobile App UI/UX Design course has undergone a major redesign, now featuring case studies from top apps, interactive design challenges, and guided prototyping exercises. The revamped curriculum aims to provide a more immersive and practical learning experience for aspiring designers.",
+        "image":"https://images.pexels.com/photos/7455908/pexels-photo-7455908.jpeg"
+    },
+    {
+        "title": "New Cybersecurity Track Now Available",
+        "story": "To meet the rising global demand for security professionals, StarCourses has released an updated Cybersecurity Track with new modules on network defense, ethical hacking, incident response, and risk management. The program blends theory, simulations, and real-world scenarios to help learners build a strong foundation in modern security practices.",
+        "image": "https://images.pexels.com/photos/60504/security-protection-anti-virus-software-60504.jpeg"
+    },
+    {
+        "title": "AI Assistants Set to Transform Workplace Productivity",
+        "story": "New AI-driven productivity tools are being adopted across global companies, automating repetitive tasks, enhancing workflow efficiency, and supporting better decision-making. Analysts predict that AI assistants will become standard tools in professional environments within the next two years.",
+        "image": "https://images.pexels.com/photos/356056/pexels-photo-356056.jpeg"
+    },
+    {
+        "title": "Global Tech Companies Invest Heavily in Green Data Centers",
+        "story": "Several leading tech firms have begun major investments in eco-friendly data centers powered by renewable energy. This shift aims to reduce carbon footprints and meet increasing sustainability targets as cloud service demands continue to grow.",
+        "image": "https://images.pexels.com/photos/1148820/pexels-photo-1148820.jpeg"
+    },
+    {
+        "title": "New Programming Language Gains Popularity Among Developers",
+        "story":"A modern, performance-focused programming language has entered the mainstream thanks to its clean syntax and high-speed execution. Early adoption among startups and open-source communities suggests it may become a strong competitor to established languages in the coming years.",
+        "image":"https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg"
+    }
+]

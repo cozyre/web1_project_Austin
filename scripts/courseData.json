@@ -1,0 +1,62 @@
+[
+    {
+        "title": "SQL",
+        "description": "Learn about queries with SQL",
+        "image": "../additional/logoMain.png",
+        "logo": "bi bi-database"
+    },
+    {
+        "title": "Git",
+        "description": "Understanding version control with Git",
+        "image": "../additional/logoMain.png",
+        "logo": "bi bi-git"
+    },
+    {
+        "title": "Javascript",
+        "description": "Script websites with Javascript",
+        "image": "../additional/logoMain.png",
+        "logo": "bi bi-javascript"
+    },
+    {
+        "title": "Bootstrap 5",
+        "description": "Make responsive elements with Bootstrap",
+        "image": "../additional/logoMain.png",
+        "logo": "bi bi-bootstrap"
+    },
+    {
+        "title": "Python",
+        "description": "Programming with Python",
+        "image": "../additional/logoMain.png",
+        "logo": "bi bi-filetype-py"
+    },
+    {
+        "title": "Database Design",
+        "description": "Design relational databases fit for companies",
+        "image": "../additional/1.jpg",
+        "logo": ""
+    },
+    {
+        "title": "Responsive Web Design",
+        "description": "Learn how to build responsive websites with HTML, CSS and Javascript",
+        "image": "../additional/2.jpg",
+        "logo": ""
+    },
+    {
+        "title": "Software Development",
+        "description": "See how the frontend and backend works",
+        "image": "../additional/3.jpg",
+        "logo": ""
+    },
+    {
+        "title": "Operating Systems",
+        "description": "Dive deep into the computer's system",
+        "image": "../additional/4.jpg",
+        "logo": ""
+    },
+    {
+        "title": "Data Analytics",
+        "description": "Find new insights from raw data",
+        "image": "../additional/5.jpg",
+        "logo": ""
+    }
+]

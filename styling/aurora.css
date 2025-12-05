@@ -1,0 +1,132 @@
+.aurora-box {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* --- Aurora Layer 1 (long vertical curtain) --- */
+.aurora-box::before {
+  content: "";
+  position: absolute;
+  inset: -12% -12%;
+  background: linear-gradient(
+      120deg,
+      rgba(80,255,210,0.2),
+      rgba(0,170,255,0.12),
+      rgba(150,80,255,0.2)
+  );
+  opacity: 0.8;
+  filter: blur(50px);
+  mix-blend-mode: screen;
+
+  animation: auroraCurtain 8s ease-in-out infinite alternate;
+}
+
+/* --- Aurora Layer 2 (wavy blobs) --- */
+.aurora-box::after {
+  content: "";
+  position: absolute;
+  inset: -10% -10%;
+  background: 
+    radial-gradient(circle at 30% 40%, rgba(0,255,180,0.25), transparent 55%),
+    radial-gradient(circle at 70% 60%, rgba(90,120,255,0.25), transparent 55%),
+    radial-gradient(circle at 50% 80%, rgba(190,60,255,0.25), transparent 60%);
+
+  filter: blur(70px);
+  mix-blend-mode: screen;
+
+  animation: auroraBlobs 15s ease-in-out infinite alternate;
+}
+/* Curtain-like movement */
+
+@keyframes auroraCurtain {
+  0% {
+    transform: translateY(0%) translateX(0%) skewX(0deg);
+  }
+  50% {
+    transform: translateY(-20%) translateX(5%) skewX(6deg);
+  }
+  100% {
+    transform: translateY(8%) translateX(-5%) skewX(-5deg);
+  }
+}
+
+/* Smooth drifting blobs */
+@keyframes auroraBlobs {
+  0% {
+    transform: translate(0%, 0%) rotate(0deg) scale(1.15);
+  }
+  50% {
+    transform: translate(10%, -10%) rotate(20deg) scale(1.25);
+  }
+  100% {
+    transform: translate(-10%, 5%) rotate(-10deg) scale(1.2);
+  }
+}
+
+/* Container for stars */
+.starry-section {
+    position: relative;
+    overflow: hidden;
+    min-height: 400px; /* Ensure minimum height */
+}
+
+/* Stars container */
+.stars {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    min-height: 100%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Ensure content stays above stars */
+.starry-section > .col-10,
+.starry-section > .col-sm-8,
+.starry-section > .col-lg-6,
+.starry-section > div {
+    position: relative;
+    z-index: 10;
+}
+
+/* Individual star */
+.star {
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+    animation: twinkle linear infinite;
+}
+
+/* Different star sizes */
+.star.small {
+    width: 1px;
+    height: 1px;
+    box-shadow: 0 0 2px rgba(255, 255, 255, 0.8);
+}
+
+.star.medium {
+    width: 2px;
+    height: 2px;
+    box-shadow: 0 0 3px rgba(255, 255, 255, 0.9);
+}
+
+.star.large {
+    width: 3px;
+    height: 3px;
+    box-shadow: 0 0 4px rgba(255, 255, 255, 1);
+}
+
+/* Twinkling animation */
+@keyframes twinkle {
+    0%, 100% {
+        opacity: 0.2;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}

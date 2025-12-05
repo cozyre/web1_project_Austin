@@ -1,0 +1,111 @@
+:root{
+    --primary-dark: #2A2A28;
+    --primary-light: #2d2e2e;
+    --accent-dark: #3b3475;
+    --accent-light: #493abb;
+    --accent-xlight: #aaa4e0;
+    --text-light: #fafafa;
+    --text-dark: #121212;
+}
+
+.th-light{
+    --primary-dark: #fafafa;
+    --primary-light: #ffffff;
+    --accent-dark: #493abb;
+    --accent-light: #aaa4e0;
+    --accent-xlight: #aaaaaa;
+    --text-light: #121212;
+    --text-dark: #ffffff;
+}
+
+main {
+    transition: all 0.5s ease-out;
+}
+
+/* hero background color */
+.space-grad{
+    background: var(--primary-light);
+    background: linear-gradient(150deg, rgba(45, 46, 46, 1) 0%, rgba(59, 52, 117, 1) 30%, rgba(67, 55, 156, 1) 64%, rgba(170, 164, 224, 1) 100%);
+    color: #fafafa;
+}
+
+.space-grad-rev{
+    background: var(--primary-light);
+    background: linear-gradient(15deg, rgba(45, 46, 46, 1) 0%, rgba(59, 52, 117, 1) 30%, rgba(67, 55, 156, 1) 75%, rgba(170, 164, 224, 1) 100%);
+    color: #fafafa;
+}
+
+.primary-dark {
+    background-color: var(--primary-dark);
+    color: var(--text-light);
+}
+
+.primary-light{
+    text-decoration: none;
+    background-color: var(--primary-light);
+    color: var(--text-light);
+}
+
+.accent-dark{
+    background-color: var(--accent-dark);
+    color: #fafafa;
+}
+
+.accent-light{
+    background-color: var(--accent-light);
+    text-decoration: none;
+    color: var(--text-light);
+    accent-color: var(--accent-light);
+}
+
+.accent-xlight{
+    background-color: var(--accent-xlight);
+}
+
+.text-light{
+    color: var(--text-light);
+}
+
+a.btn.accent-light:hover{
+    background-color: var(--accent-xlight);
+    text-decoration: none;
+}
+
+li{
+    list-style-type: none;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+/* icon size */
+.det{
+    font-size: 1.5rem;
+}
+
+/* tab effects */
+.tab{
+    transition: all 0.5s ease;
+}
+
+.tab:hover{
+    background: linear-gradient(90deg, rgba(170, 164, 224, 1) 0%, rgba(85, 70, 196, 1) 15%, rgba(59, 52, 117, 1) 50%, rgba(85, 70, 196, 1) 85%, rgba(170, 164, 224, 1) 100%);
+    letter-spacing: 0.1rem;
+}
+
+.active-tab{
+    font-weight: bold;
+    font-size: medium;
+}
+
+/* card hover */
+.card{
+    transition: all 0.3s ease-in-out;
+}
+.card:hover{
+    transform: translateY(-5%);
+    scale: 1.05;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+}

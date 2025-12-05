@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Certified Web Development Foundations",
+    "description": "Validates essential skills in HTML, CSS, and JavaScript for building modern websites."
+  },
+  {
+    "title": "Python Programming Essentials",
+    "description": "Demonstrates core Python proficiency through problem-solving and practical coding exercises."
+  },
+  {
+    "title": "Full-Stack Developer Certification",
+    "description": "Certifies the ability to build complete web applications using both front-end and back-end technologies."
+  },
+  {
+    "title": "Data Science Fundamentals",
+    "description": "Covers key concepts in data analysis, visualization, and basic machine learning techniques."
+  },
+  {
+    "title": "Machine Learning Foundations",
+    "description": "Proves understanding of supervised and unsupervised learning along with model evaluation methods."
+  },
+  {
+    "title": "Cybersecurity Analyst Certification",
+    "description": "Validates skills in threat detection, network defense strategies, and incident response procedures."
+  },
+  {
+    "title": "Cloud Computing Practitioner",
+    "description": "Confirms foundational knowledge of cloud services, deployment models, and core cloud technologies."
+  },
+  {
+    "title": "Mobile App Development with React Native",
+    "description": "Certifies the ability to build cross-platform mobile applications using React Native."
+  },
+  {
+    "title": "UI/UX Design Professional",
+    "description": "Demonstrates capability in user research, wireframing, and creating intuitive digital interfaces."
+  },
+  {
+    "title": "DevOps & CI/CD Foundations",
+    "description": "Validates understanding of automation, continuous integration, continuous deployment, and workflow optimization."
+  }
+]
