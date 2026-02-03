@@ -56,36 +56,36 @@
     <div class="carousel-inner">
       
       <div class="carousel-item active">
-        <div class="container primary-dark rounded-2" role="button" data-href="dummy.php">
-          <img src="../additional/2.jpg" class="d-block object-fit-cover" alt="Image 1">
+        <div class="container primary-dark rounded-2" role="button" onclick="location.href='indexIn.php?index=9'">
+          <img src="additional/2.jpg" class="d-block object-fit-cover" alt="Image 1">
           <div class="text rounded-2">Database</div>
         </div>
       </div>
 
       <div class="carousel-item">
-        <div class="container primary-dark rounded-2" role="button" data-href="dummy.php">
-          <img src="../additional/5.jpg" class="d-block object-fit-cover" alt="Image 2">
+        <div class="container primary-dark rounded-2" role="button" onclick="location.href='indexIn.php?index=9'">
+          <img src="additional/5.jpg" class="d-block object-fit-cover" alt="Image 2">
           <div class="text rounded-2">Backend</div>
         </div>
       </div>
       
       <div class="carousel-item">
-        <div class="container primary-dark rounded-2" role="button" data-href="dummy.php">
-          <img src="../additional/3.jpg" class="d-block object-fit-cover" alt="Image 3">
+        <div class="container primary-dark rounded-2" role="button" onclick="location.href='indexIn.php?index=9'">
+          <img src="additional/3.jpg" class="d-block object-fit-cover" alt="Image 3">
           <div class="text rounded-2">Frontend</div>
         </div>
       </div>
 
       <div class="carousel-item">
-        <div class="container primary-dark rounded-2" role="button" data-href="dummy.php">
-          <img src="../additional/1.jpg" class="d-block object-fit-cover" alt="Image 4">
+        <div class="container primary-dark rounded-2" role="button" onclick="location.href='indexIn.php?index=9'">
+          <img src="additional/1.jpg" class="d-block object-fit-cover" alt="Image 4">
           <div class="text rounded-2">API</div>
         </div>
       </div>
 
       <div class="carousel-item">
-        <div class="container primary-dark rounded-2" role="button" data-href="dummy.php">
-          <img src="../additional/4.jpg" class="d-block object-fit-cover" alt="Image 4">
+        <div class="container primary-dark rounded-2" role="button" onclick="location.href='indexIn.php?index=9'">
+          <img src="additional/4.jpg" class="d-block object-fit-cover" alt="Image 4">
           <div class="text rounded-2">Data Analytics</div>
         </div>
       </div>

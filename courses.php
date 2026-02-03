@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
-    <?php include("../components/head.html"); ?>
+    <?php include("components/head.html"); ?>
 
     <body class="primary-light text-light">
-    <?php include('../components/header3.html'); ?>
+    <?php include('components/header3.php'); ?>
 
     <main class="row">
         <div id="empty-div" class="m-4"></div>
@@ -65,7 +65,7 @@
                 
                 <?php
                 // cards from JSON file
-                $jsonData = file_get_contents('../scripts/courseData.json');
+                $jsonData = file_get_contents('scripts/courseData.json');
                 $data = json_decode($jsonData, true);
 
                 foreach($data as $item){
@@ -102,7 +102,7 @@
             </div>
         </aside>
     </main>
-    <?php include('../components/theme.html'); ?>
-    <?php include('../components/scriptLink.php'); ?>
+    <?php include('components/theme.html'); ?>
+    <?php include('components/scriptLink.php'); ?>
     </body>
 </html>

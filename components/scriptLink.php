@@ -9,5 +9,5 @@
     crossorigin="anonymous">
 </script>
 <script src="https://unpkg.com/@popperjs/core@2"></script>
-<script src="../scripts/elements.js"></script>
-<script src="../scripts/animation.js"></script>
+<script src="scripts/elements.js"></script>
+<script src="scripts/animation.js"></script>
